@@ -1,3 +1,15 @@
+# The Molecule Clinic
+
+I build research and engineering tools, with a focus on clearly documented experiments and their limits.
+
+- **Computational research:** exploratory molecular modelling and research reporting.
+- **Adaptive control:** [MITIAR-OMEGA](https://github.com/The-Molecule-Clinic/MITIAR-OMEGA) documents a CPU-only MuJoCo cartpole experiment under changing dynamics.
+- **Chip design:** SKY130 RTL synthesis and gate-level verification.
+
+[Contact me on LinkedIn](https://www.linkedin.com/in/valerii-vitalievich-479a7540a/)
+
+---
+
 # The Molecule Clinic: Deterministic Molecular Topology Engine
 
 A high-performance computational framework for generating precise 3D Cartesian XYZ coordinates and directed acyclic graph (DAG) meshes for complex molecular structures. 
@@ -32,6 +44,6 @@ We understand the strict IP and NDA requirements of corporate R&D. To verify our
 
 ## 📬 How to Place an Order or Request a Trial
 To initiate an anonymous enterprise trial or purchase computational results under a corporate master service agreement (MSA):
-* Contact our Lead Scientist via LinkedIn: [Insert your LinkedIn profile link here]
+* Contact our Lead Scientist via LinkedIn: [Valerii Vitalievich](https://www.linkedin.com/in/valerii-vitalievich-479a7540a/)
 * Secure B2B Procurement: *Our platform onboarding on institutional marketplaces (such as Scientist.com) is currently active.*
 
