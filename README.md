@@ -12,9 +12,15 @@
 
 Reports separate computational predictions from experimental evidence and document limitations. Docking scores are not measured binding affinities. These results are for research use only.
 
+### Portfolio examples
+
+**[Open the sample scientific report (PDF)](https://github.com/The-Molecule-Clinic/the-molecule-clinic/blob/main/OpenPharma_Sample_Scientific_Report.pdf)** · [Docking overview](https://github.com/The-Molecule-Clinic/the-molecule-clinic/blob/main/Molecular_Docking.png) · [Predicted binding-pocket contacts](https://github.com/The-Molecule-Clinic/the-molecule-clinic/blob/main/Binding_Pocket.png)
+
+![Virtual screening benchmark showing predicted rankings and the predefined criteria](https://raw.githubusercontent.com/The-Molecule-Clinic/the-molecule-clinic/main/Virtual_Screening.png)
+
 ### What the benchmark showed
 
-In one public-data screening benchmark, all 50 compounds were scored. Two of the five known actives ranked in the top five, and ROC AUC was 0.67. The run did not meet the predefined acceptance criteria. It demonstrates the ranking and reporting workflow, not validated predictive performance.
+In one public-data screening benchmark, all 50 compounds were scored. Two of the five known actives ranked in the top five, and ROC AUC was 0.67. The run did not meet the predefined acceptance criteria. It demonstrates the ranking and reporting workflow, not validated predictive performance. The sample docking report illustrates a separate run.
 
 **Discuss a pilot:** [Message Valerii Vitalievich on LinkedIn](https://www.linkedin.com/in/valerii-vitalievich-479a7540a/) with a non-confidential outline of your target, compound set size, and the decision the results should help you make.
 
