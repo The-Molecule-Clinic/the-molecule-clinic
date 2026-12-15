@@ -1,5 +1,7 @@
 # The Molecule Clinic
 
+**[Registered supplier on Scientist.com · Request a computational research quote](https://app.scientist.com/domain_switcher?redirect=/providers/the-molecule-clinic)**
+
 ## OpenPharma Studio
 
 **Computational screening and reporting for early-stage research.** OpenPharma Studio helps research teams decide which compounds to review or test next by turning a screening brief into a ranked shortlist and a report that explains how it was produced.
